@@ -1,0 +1,8 @@
+com/example/movierec/entity/AppFeedback.class
+com/example/movierec/App.class
+com/example/movierec/service/AuthService.class
+com/example/movierec/config/HibernateUtil.class
+com/example/movierec/service/AppFeedbackService.class
+com/example/movierec/entity/Movie.class
+com/example/movierec/service/MovieService.class
+com/example/movierec/entity/User.class
